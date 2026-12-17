@@ -1,5 +1,9 @@
 
-/* General settings */
+/* =================================
+   DA.CROCHET.COTTAGE
+   Colourful Handmade Boutique Theme
+================================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -12,15 +16,17 @@ html {
 
 body {
     font-family: Georgia, serif;
-    background-color: #faf7f2;
-    color: #514239;
-    line-height: 1.6;
+    background: #fff8ef;
+    color: #59445f;
+    line-height: 1.7;
 }
 
-/* Navigation */
+/* NAVIGATION */
+
 header {
-    background-color: #eee7dc;
-    padding: 15px 7%;
+    background: #f9dce5;
+    padding: 16px 6%;
+    border-bottom: 3px solid #efd0dc;
 }
 
 nav {
@@ -34,80 +40,144 @@ nav {
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
     text-decoration: none;
-    color: #514239;
-    font-size: 20px;
+    color: #704b68;
+    font-size: 23px;
     font-weight: bold;
 }
 
 .logo img {
-    width: 55px;
-    height: 55px;
+    width: 60px;
+    height: 60px;
     object-fit: contain;
+}
+
+nav div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
 nav div a {
     text-decoration: none;
-    color: #514239;
-    margin-left: 20px;
-    font-size: 16px;
+    color: #704b68;
+    font-size: 17px;
+    padding: 9px 15px;
+    border-radius: 25px;
+    transition: 0.3s;
 }
 
-/* Home section */
+nav div a:hover {
+    background: #fff8ef;
+    color: #b45e83;
+}
+
+/* HOME / HERO */
+
 #home {
     text-align: center;
-    padding: 110px 20px;
-    background-color: #e9dfd2;
+    padding: 120px 20px;
+    background: linear-gradient(
+        135deg,
+        #f9dce5,
+        #e7ddf8,
+        #fce3cf
+    );
 }
 
 #home h1 {
-    font-size: 42px;
-    margin-bottom: 15px;
+    color: #704b68;
+    font-size: 48px;
+    margin-bottom: 20px;
 }
 
 #home p {
-    font-size: 18px;
-    margin-bottom: 25px;
+    color: #69556d;
+    font-size: 20px;
+    margin-bottom: 30px;
 }
 
 #home a {
     display: inline-block;
-    background-color: #8b7564;
+    background: #a86f91;
     color: white;
-    padding: 12px 25px;
-    border-radius: 5px;
+    padding: 14px 30px;
+    border-radius: 30px;
     text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+    box-shadow: 0 5px 12px #b68aa544;
 }
 
-/* Shop section */
-#shop {
+#home a:hover {
+    background: #805474;
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTION HEADINGS */
+
+#shop,
+#about,
+#contact {
     text-align: center;
-    padding: 65px 7%;
+    padding: 75px 7%;
 }
 
 #shop h2,
 #about h2,
 #contact h2 {
-    font-size: 30px;
-    margin-bottom: 12px;
+    color: #805474;
+    font-size: 34px;
+    margin-bottom: 15px;
 }
+
+#shop > p {
+    color: #826d80;
+    font-size: 17px;
+}
+
+/* PRODUCT COLLECTION */
 
 .product-container {
     display: flex;
     justify-content: center;
     align-items: stretch;
     flex-wrap: wrap;
-    gap: 25px;
-    margin-top: 35px;
+    gap: 28px;
+    margin-top: 40px;
 }
 
 .product-card {
-    background-color: white;
+    background: white;
     width: 280px;
     padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+    border-radius: 20px;
+    border: 2px solid #f3dce8;
+    box-shadow: 0 6px 18px #a98ba51a;
+    transition: 0.3s;
+    overflow: hidden;
+}
+
+.product-card:nth-child(4n+1) {
+    border-top: 6px solid #e8a8c1;
+}
+
+.product-card:nth-child(4n+2) {
+    border-top: 6px solid #b9a3e3;
+}
+
+.product-card:nth-child(4n+3) {
+    border-top: 6px solid #f1bd96;
+}
+
+.product-card:nth-child(4n) {
+    border-top: 6px solid #9fcbb0;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px #a98ba533;
 }
 
 .product-card img {
@@ -115,140 +185,75 @@ nav div a {
     height: 230px;
     object-fit: contain;
     display: block;
-    border-radius: 7px;
+    border-radius: 12px;
+    background: #fff8f5;
 }
 
 .product-card h3 {
-    margin-top: 15px;
-    text-transform: capitalize;
+    color: #704b68;
+    margin-top: 18px;
+    font-size: 20px;
 }
 
 .product-card p {
-    margin: 8px 0 15px;
+    color: #a36582;
+    font-size: 18px;
+    font-weight: bold;
+    margin: 10px 0 18px;
 }
 
-/* Enquiry buttons */
-.enquire-btn {
-    background-color: #8b7564;
-    color: white;
-    border: none;
-    padding: 11px 20px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-family: Georgia, serif;
-    font-size: 15px;
-}
-
-.enquire-btn:hover {
-    background-color: #695446;
-}
-
-/* Enquiry box */
-.enquiry-box {
-    width: 100%;
-    max-width: 600px;
-    margin: 35px auto 0;
-    padding: 25px;
-    background-color: #eee7dc;
-    border-radius: 10px;
-}
-
-.enquiry-box a {
-    display: inline-block;
-    margin-top: 12px;
-    color: #695446;
-}
-
-/* About and Contact */
-#about,
-#contact {
-    text-align: center;
-    padding: 65px 20px;
-}
-
-#about {
-    background-color: #eee7dc;
-}
-
-#contact a {
-    color: #695446;
-}
-
-/* Footer */
-footer {
-    background-color: #514239;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-/* Mobile responsive design */
-@media (max-width: 600px) {
-    nav {
-        flex-direction: column;
-    }
-
-    nav div a {
-        margin: 0 8px;
-    }
-
-    #home {
-        padding: 75px 15px;
-    }
-
-    #home h1 {
-        font-size: 30px;
-    }
-
-    .product-card {
-        width: 100%;
-        max-width: 320px;
-    }
-
-    #shop h2,
-    #about h2,
-    #contact h2 {
-        font-size: 26px;
-    }
-}
-
-/* Shopping Cart */
-
-#cart {
-    text-align: center;
-    padding: 60px 7%;
-    background-color: #eee7dc;
-}
-
-#cart h2 {
-    font-size: 30px;
-    margin-bottom: 25px;
-}
+/* BUTTONS */
 
 .add-to-cart,
 .remove-item,
-.quantity-btn {
-    background-color: #8b7564;
+.quantity-btn,
+.enquire-btn {
+    background: #a86f91;
     color: white;
     border: none;
-    padding: 10px 16px;
-    border-radius: 5px;
+    padding: 12px 20px;
+    border-radius: 25px;
     cursor: pointer;
     font-family: Georgia, serif;
+    font-size: 15px;
+    transition: 0.3s;
 }
 
 .add-to-cart:hover,
 .remove-item:hover,
-.quantity-btn:hover {
-    background-color: #695446;
+.quantity-btn:hover,
+.enquire-btn:hover {
+    background: #805474;
+    transform: scale(1.04);
+}
+
+/* SHOPPING CART */
+
+#cart {
+    text-align: center;
+    padding: 65px 7%;
+    background: linear-gradient(
+        135deg,
+        #e7ddf8,
+        #f9dce5
+    );
+    border-radius: 30px;
+    margin: 30px 5%;
+}
+
+#cart h2 {
+    color: #704b68;
+    font-size: 32px;
+    margin-bottom: 25px;
 }
 
 .cart-item {
     background: white;
-    padding: 15px;
+    padding: 18px;
     margin: 12px auto;
     max-width: 650px;
-    border-radius: 8px;
+    border-radius: 15px;
+    border: 1px solid #ead8ed;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -262,7 +267,8 @@ footer {
 
 .cart-total {
     margin-top: 25px;
-    font-size: 20px;
+    font-size: 21px;
+    color: #704b68;
 }
 
 .quantity-controls {
@@ -271,7 +277,118 @@ footer {
     gap: 10px;
 }
 
+#contact-link {
+    display: inline-block;
+    margin: 25px 0;
+    color: #805474;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* ABOUT SECTION */
+
+#about {
+    background: #dcefe2;
+    margin-top: 45px;
+}
+
+#about p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #526c5d;
+    font-size: 18px;
+}
+
+/* CONTACT SECTION */
+
+#contact {
+    background: #fce3cf;
+}
+
+#contact p {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+#contact a {
+    color: #a65f78;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    background: #704b68;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* RESPONSIVE DESIGN */
+
 @media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav div {
+        justify-content: center;
+    }
+
+    nav div a {
+        font-size: 15px;
+        padding: 7px 10px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    #home {
+        padding: 80px 18px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home p {
+        font-size: 17px;
+    }
+
+    .product-card {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    #shop,
+    #about,
+    #contact {
+        padding: 55px 18px;
+    }
+
+    #shop h2,
+    #about h2,
+    #contact h2 {
+        font-size: 27px;
+    }
+
+    #cart {
+        margin: 20px 12px;
+        padding: 40px 15px;
+    }
+
     .cart-item {
         flex-direction: column;
         text-align: center;
